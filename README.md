@@ -24,6 +24,16 @@ Unlike traditional AI tools that merely suggest actions, this assistant takes re
 - **Personal or educational use for free** (see License below)  
 
  License
+ This application is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](https://www.gnu.org/licenses/agpl-3.0.html).
+Permitted:**
+- Copying, distributing, developing, and contributing
+
+Not Permitted:**
+- Using it for commercial purposes without written permission from the developer
+
+ Commercial Use
+
+To obtain a license to use the app commercially (in a company, paid app, or subscription project), please contact:
 
 This project is licensed under a **Custom License** inspired by the Creative Commons:
 
